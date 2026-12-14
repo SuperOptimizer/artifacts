@@ -1,0 +1,10 @@
+{
+ "fragment": "frag1",
+ "grid_um": 9.72,
+ "step": 3,
+ "canvas_um": 3.24,
+ "shape": [
+  2727,
+  2110
+ ]
+}
